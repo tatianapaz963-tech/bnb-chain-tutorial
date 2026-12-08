@@ -2,7 +2,7 @@
 Blockchain tutorials using BNB Chain. Learn how to build Decentralized Applications (Dapps) on BNB Chain and Solidity Smart contracts.
 
 Covers:
-- BNB Chain
+- BNB Chain https://github.com/binance/binance-connector-python/pull/518#discussion_r4843714146
 - Solidity
 - Web3
 - Truffle
